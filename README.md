@@ -46,6 +46,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0165-compare-version-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0165-compare-version-numbers) |
 | [0171-excel-sheet-column-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0344-reverse-string) |
@@ -209,6 +210,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0198-house-robber](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
@@ -221,6 +223,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0139-word-break](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0140-word-break-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Bit Manipulation
 |  |
@@ -499,6 +502,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0095-unique-binary-search-trees-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0131-palindrome-partitioning](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0140-word-break-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0140-word-break-ii) |
+| [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 ## Quickselect
 |  |
 | ------- |
@@ -517,6 +521,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0085-maximal-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 ## Monotonic Stack
 |  |
 | ------- |
