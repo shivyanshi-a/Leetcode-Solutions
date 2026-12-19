@@ -259,6 +259,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0324-wiggle-sort-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0324-wiggle-sort-ii) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -442,6 +443,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 | [0313-super-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0313-super-ugly-number) |
+| [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
 ## Simulation
 |  |
 | ------- |
@@ -850,6 +852,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0223-rectangle-area](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0223-rectangle-area) |
+| [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
 ## Queue
 |  |
 | ------- |
