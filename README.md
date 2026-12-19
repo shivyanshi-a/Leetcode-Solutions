@@ -347,6 +347,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0198-house-robber](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0221-maximal-square) |
+| [0233-number-of-digit-one](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -381,6 +382,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0233-number-of-digit-one) |
 ## Simulation
 |  |
 | ------- |
@@ -461,6 +463,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0206-reverse-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0233-number-of-digit-one) |
 ## Binary Search
 |  |
 | ------- |
