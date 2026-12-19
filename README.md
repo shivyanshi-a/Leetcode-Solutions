@@ -226,6 +226,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0090-subsets-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0137-single-number-ii) |
+| [0191-number-of-1-bits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0191-number-of-1-bits) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 ## Counting
 |  |
@@ -266,6 +267,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Sliding Window
