@@ -247,6 +247,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0274-h-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0274-h-index) |
 | [0300-longest-increasing-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -617,6 +618,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0304-range-sum-query-2d-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -756,6 +758,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0295-find-median-from-data-stream](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -791,6 +794,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
 ## Binary Indexed Tree
 |  |
 | ------- |
