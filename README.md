@@ -368,6 +368,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0233-number-of-digit-one](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -407,6 +408,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0263-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 ## Simulation
 |  |
 | ------- |
@@ -715,6 +717,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0207-course-schedule](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 ## Graph Theory
 |  |
 | ------- |
@@ -817,4 +820,12 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
