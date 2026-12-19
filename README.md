@@ -618,4 +618,5 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0175-combine-two-tables](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0176-second-highest-salary) |
 | [0178-rank-scores](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0178-rank-scores) |
+| [0180-consecutive-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0180-consecutive-numbers) |
 <!---LeetCode Topics End-->
