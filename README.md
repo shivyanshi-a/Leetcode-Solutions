@@ -248,6 +248,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0300-longest-increasing-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
+| [0312-burst-balloons](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0312-burst-balloons) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -381,6 +382,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0312-burst-balloons](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0312-burst-balloons) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
