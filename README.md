@@ -369,6 +369,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0096-unique-binary-search-trees](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
+| [0223-rectangle-area](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 ## Simulation
 |  |
 | ------- |
@@ -706,4 +707,8 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
