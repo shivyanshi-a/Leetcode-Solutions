@@ -55,6 +55,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 | [0290-word-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0290-word-pattern) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
@@ -563,6 +564,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
@@ -660,6 +662,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -694,6 +697,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -726,6 +730,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0210-course-schedule-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Graph Theory
 |  |
 | ------- |
@@ -742,6 +747,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0225-implement-stack-using-queues](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
