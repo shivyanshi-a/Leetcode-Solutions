@@ -49,6 +49,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
@@ -372,6 +373,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0171-excel-sheet-column-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0223-rectangle-area](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
+| [0227-basic-calculator-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0227-basic-calculator-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -398,6 +400,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0173-binary-search-tree-iterator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0227-basic-calculator-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0227-basic-calculator-ii) |
 ## Rolling Hash
 |  |
 | ------- |
