@@ -44,6 +44,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0140-word-break-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0165-compare-version-numbers) |
+| [0171-excel-sheet-column-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0214-shortest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0344-reverse-string) |
@@ -336,6 +337,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0089-gray-code](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0171-excel-sheet-column-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0171-excel-sheet-column-number) |
 ## Simulation
 |  |
 | ------- |
