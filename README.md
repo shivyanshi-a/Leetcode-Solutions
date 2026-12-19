@@ -503,6 +503,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
@@ -591,6 +592,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0173-binary-search-tree-iterator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -620,6 +622,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0173-binary-search-tree-iterator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0199-binary-tree-right-side-view](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0226-invert-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -648,6 +651,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Graph Theory
 |  |
 | ------- |
