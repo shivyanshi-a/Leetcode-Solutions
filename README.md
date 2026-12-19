@@ -408,6 +408,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -681,6 +682,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0173-binary-search-tree-iterator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0225-implement-stack-using-queues](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -740,6 +742,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
