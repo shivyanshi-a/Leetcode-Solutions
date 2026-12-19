@@ -53,6 +53,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
@@ -409,6 +410,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
+| [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 ## Simulation
 |  |
 | ------- |
@@ -580,6 +582,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0140-word-break-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 ## Quickselect
 |  |
 | ------- |
