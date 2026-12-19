@@ -56,6 +56,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 | [0290-word-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
@@ -593,6 +594,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
+| [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 ## Quickselect
 |  |
 | ------- |
@@ -734,6 +736,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0226-invert-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 ## Graph Theory
 |  |
 | ------- |
