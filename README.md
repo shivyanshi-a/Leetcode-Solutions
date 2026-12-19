@@ -131,6 +131,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0219-contains-duplicate-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
@@ -274,6 +275,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0215-kth-largest-element-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
@@ -359,6 +361,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0221-maximal-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0221-maximal-square) |
 | [0233-number-of-digit-one](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -396,6 +399,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0233-number-of-digit-one](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0263-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 ## Simulation
 |  |
 | ------- |
