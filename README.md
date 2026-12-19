@@ -204,6 +204,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0169-majority-element](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0174-dungeon-game) |
+| [0198-house-robber](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
@@ -312,6 +313,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0140-word-break-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0174-dungeon-game) |
+| [0198-house-robber](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
