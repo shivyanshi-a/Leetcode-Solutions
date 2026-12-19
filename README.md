@@ -251,6 +251,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0137-single-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0191-number-of-1-bits) |
 | [0222-count-complete-tree-nodes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0231-power-of-two](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 ## Counting
 |  |
@@ -379,6 +380,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0223-rectangle-area](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0227-basic-calculator-ii) |
+| [0231-power-of-two](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0231-power-of-two) |
 ## Simulation
 |  |
 | ------- |
@@ -457,6 +459,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0143-reorder-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0231-power-of-two) |
 ## Binary Search
 |  |
 | ------- |
