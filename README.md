@@ -205,6 +205,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0169-majority-element](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0174-dungeon-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
@@ -380,6 +381,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 ## Linked List
 |  |
 | ------- |
@@ -466,6 +468,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0133-clone-graph](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
@@ -505,6 +508,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0079-word-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -602,6 +606,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0127-word-ladder](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 ## Graph Theory
 |  |
 | ------- |
