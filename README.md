@@ -254,6 +254,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0313-super-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0313-super-ugly-number) |
 | [0321-create-maximum-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0321-create-maximum-number) |
 | [0324-wiggle-sort-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0324-wiggle-sort-ii) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -392,6 +393,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0300-longest-increasing-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0312-burst-balloons](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0312-burst-balloons) |
 | [0313-super-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0313-super-ugly-number) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -585,6 +587,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
@@ -634,6 +637,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0221-maximal-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -652,6 +656,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0139-word-break](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0140-word-break-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Tree
 |  |
 | ------- |
@@ -756,12 +761,14 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Graph Theory
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Design
 |  |
 | ------- |
@@ -801,10 +808,12 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0207-course-schedule](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0207-course-schedule) |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
