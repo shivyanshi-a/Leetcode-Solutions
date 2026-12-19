@@ -75,6 +75,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0796-rotate-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0796-rotate-string) |
 | [0917-reverse-only-letters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0917-reverse-only-letters) |
 | [1328-break-a-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1328-break-a-palindrome) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -109,6 +110,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0917-reverse-only-letters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0917-reverse-only-letters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -260,6 +262,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Trie
 |  |
 | ------- |
