@@ -587,6 +587,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0412-fizz-buzz](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0441-arranging-coins](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0441-arranging-coins) |
+| [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -623,6 +624,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
+| [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -670,6 +672,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0432-all-oone-data-structure](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0432-all-oone-data-structure) |
+| [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 ## Recursion
 |  |
 | ------- |
