@@ -86,6 +86,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0468-validate-ip-address](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
+| [0481-magical-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0481-magical-string) |
 | [0520-detect-capital](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
@@ -134,6 +135,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
 | [0466-count-the-repetitions](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0466-count-the-repetitions) |
 | [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
+| [0481-magical-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0481-magical-string) |
 | [0541-reverse-string-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
