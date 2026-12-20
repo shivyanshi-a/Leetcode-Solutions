@@ -71,6 +71,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -548,6 +549,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0391-perfect-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
 | [0398-random-pick-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0398-random-pick-index) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0412-fizz-buzz](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
 | ------- |
@@ -556,6 +558,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0059-spiral-matrix-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0068-text-justification) |
+| [0412-fizz-buzz](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 ## Stack
 |  |
 | ------- |
