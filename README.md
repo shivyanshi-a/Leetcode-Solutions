@@ -152,6 +152,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
@@ -516,6 +517,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 ## Linked List
 |  |
 | ------- |
@@ -579,6 +581,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0300-longest-increasing-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
@@ -829,6 +832,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0304-range-sum-query-2d-immutable) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -884,6 +888,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 ## Geometry
 |  |
 | ------- |
@@ -933,6 +938,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
