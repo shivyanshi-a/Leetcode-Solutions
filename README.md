@@ -717,6 +717,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0385-mini-parser](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0385-mini-parser) |
 | [0386-lexicographical-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0386-lexicographical-numbers) |
 | [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
+| [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
@@ -830,6 +831,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0337-house-robber-iii) |
+| [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -867,6 +869,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0337-house-robber-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0337-house-robber-iii) |
+| [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -903,6 +906,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0365-water-and-jug-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
+| [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 ## Graph Theory
 |  |
 | ------- |
