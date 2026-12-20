@@ -202,6 +202,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0460-lfu-cache) |
 | [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
+| [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
@@ -376,6 +377,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
 | [0485-max-consecutive-ones](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
+| [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -421,6 +423,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0476-number-complement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
+| [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 ## Counting
 |  |
 | ------- |
@@ -880,6 +883,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0357-count-numbers-with-unique-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0401-binary-watch](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0401-binary-watch) |
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
+| [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 ## Quickselect
 |  |
 | ------- |
