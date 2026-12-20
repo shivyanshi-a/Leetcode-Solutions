@@ -350,6 +350,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0454-4sum-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0454-4sum-ii) |
 | [0455-assign-cookies](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0455-assign-cookies) |
+| [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -643,6 +644,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
+| [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -737,6 +739,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0410-split-array-largest-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0436-find-right-interval](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0441-arranging-coins) |
+| [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
@@ -863,6 +866,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0085-maximal-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0321-create-maximum-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 ## Combinatorics
 |  |
 | ------- |
@@ -1086,6 +1090,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0220-contains-duplicate-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+| [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 ## Geometry
 |  |
 | ------- |
