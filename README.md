@@ -69,6 +69,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -344,6 +345,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0393-utf-8-validation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0393-utf-8-validation) |
 | [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
 | [0401-binary-watch](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0401-binary-watch) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Counting
 |  |
 | ------- |
@@ -538,6 +540,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0390-elimination-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0390-elimination-game) |
 | [0391-perfect-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
 | [0398-random-pick-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0398-random-pick-index) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Simulation
 |  |
 | ------- |
