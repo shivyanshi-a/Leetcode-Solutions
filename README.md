@@ -606,11 +606,13 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0354-russian-doll-envelopes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0354-russian-doll-envelopes) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0367-valid-perfect-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 ## Merge Sort
 |  |
 | ------- |
