@@ -505,6 +505,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
 ## Simulation
 |  |
 | ------- |
@@ -580,6 +581,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0234-palindrome-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0328-odd-even-linked-list) |
 | [0355-design-twitter](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0355-design-twitter) |
+| [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
 ## Recursion
 |  |
 | ------- |
@@ -1034,4 +1036,9 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
