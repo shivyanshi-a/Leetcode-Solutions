@@ -408,6 +408,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0313-super-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0313-super-ugly-number) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0337-house-robber-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0337-house-robber-iii) |
+| [0343-integer-break](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0343-integer-break) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -452,6 +453,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0313-super-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0313-super-ugly-number) |
 | [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
 | [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0343-integer-break) |
 ## Simulation
 |  |
 | ------- |
