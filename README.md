@@ -203,6 +203,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0460-lfu-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0460-lfu-cache) |
 | [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
 | [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
+| [0496-next-greater-element-i](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
@@ -380,6 +381,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0494-target-sum) |
+| [0496-next-greater-element-i](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -700,6 +702,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -931,6 +934,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0321-create-maximum-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0321-create-maximum-number) |
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
+| [0496-next-greater-element-i](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 ## Combinatorics
 |  |
 | ------- |
