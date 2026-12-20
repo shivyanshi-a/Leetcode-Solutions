@@ -229,6 +229,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0455-assign-cookies) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Array
@@ -355,6 +356,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0455-assign-cookies](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -614,6 +616,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0447-number-of-boomerangs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0447-number-of-boomerangs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0458-poor-pigs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0458-poor-pigs) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 ## Simulation
 |  |
 | ------- |
