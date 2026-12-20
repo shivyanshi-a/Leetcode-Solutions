@@ -514,6 +514,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0384-shuffle-an-array) |
+| [0390-elimination-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0390-elimination-game) |
 ## Simulation
 |  |
 | ------- |
@@ -609,6 +610,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0234-palindrome-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
+| [0390-elimination-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0390-elimination-game) |
 ## Binary Search
 |  |
 | ------- |
