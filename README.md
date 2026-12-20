@@ -166,6 +166,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0391-perfect-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0398-random-pick-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0398-random-pick-index) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -531,6 +532,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0384-shuffle-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0384-shuffle-an-array) |
 | [0390-elimination-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0390-elimination-game) |
 | [0391-perfect-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
+| [0398-random-pick-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0398-random-pick-index) |
 ## Simulation
 |  |
 | ------- |
@@ -1077,8 +1079,10 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
 | [0384-shuffle-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0384-shuffle-an-array) |
+| [0398-random-pick-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0398-random-pick-index) |
 ## Reservoir Sampling
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0382-linked-list-random-node) |
+| [0398-random-pick-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
