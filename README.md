@@ -374,6 +374,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
 | [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
+| [0485-max-consecutive-ones](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
