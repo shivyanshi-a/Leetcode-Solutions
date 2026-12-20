@@ -544,6 +544,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0416-partition-equal-subset-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0446-arithmetic-slices-ii-subsequence) |
+| [0458-poor-pigs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0458-poor-pigs) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -610,6 +611,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0447-number-of-boomerangs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0447-number-of-boomerangs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0458-poor-pigs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0458-poor-pigs) |
 ## Simulation
 |  |
 | ------- |
@@ -874,6 +876,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0062-unique-paths) |
+| [0458-poor-pigs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0458-poor-pigs) |
 ## Memoization
 |  |
 | ------- |
