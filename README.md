@@ -294,6 +294,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0231-power-of-two](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 ## Counting
 |  |
@@ -450,6 +451,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 | [0313-super-ugly-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0313-super-ugly-number) |
 | [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
+| [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
 ## Simulation
 |  |
 | ------- |
@@ -539,6 +541,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0233-number-of-digit-one](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0234-palindrome-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
 ## Binary Search
 |  |
 | ------- |
