@@ -147,6 +147,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0268-missing-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [0336-palindrome-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0336-palindrome-pairs) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
@@ -175,6 +176,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0274-h-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0274-h-index) |
 | [0295-find-median-from-data-stream](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0324-wiggle-sort-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0324-wiggle-sort-ii) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
@@ -266,6 +268,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0334-increasing-triplet-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
 | [0336-palindrome-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0336-palindrome-pairs) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -303,6 +306,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0169-majority-element](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
@@ -314,12 +318,14 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0239-sliding-window-maximum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0264-ugly-number-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0295-find-median-from-data-stream](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Greedy
@@ -351,6 +357,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0218-the-skyline-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0324-wiggle-sort-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0324-wiggle-sort-ii) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Sliding Window
 |  |
@@ -644,6 +651,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0324-wiggle-sort-ii) |
+| [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 ## Matrix
 |  |
 | ------- |
