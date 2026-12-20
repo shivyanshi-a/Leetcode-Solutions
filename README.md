@@ -75,6 +75,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0420-strong-password-checker](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0420-strong-password-checker) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
+| [0433-minimum-genetic-mutation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0459-repeated-substring-pattern) |
@@ -177,6 +178,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0423-reconstruct-original-digits-from-english](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0432-all-oone-data-structure](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0432-all-oone-data-structure) |
+| [0433-minimum-genetic-mutation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0433-minimum-genetic-mutation) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
@@ -953,6 +955,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0407-trapping-rain-water-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0429-n-ary-tree-level-order-traversal) |
+| [0433-minimum-genetic-mutation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0433-minimum-genetic-mutation) |
 ## Graph Theory
 |  |
 | ------- |
@@ -1154,4 +1157,8 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0433-minimum-genetic-mutation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
