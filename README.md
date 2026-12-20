@@ -309,6 +309,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0208-implement-trie-prefix-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0212-word-search-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0336-palindrome-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0336-palindrome-pairs) |
+| [0386-lexicographical-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0386-lexicographical-numbers) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Bit Manipulation
 |  |
@@ -684,6 +685,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0337-house-robber-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0337-house-robber-iii) |
 | [0365-water-and-jug-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0385-mini-parser](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0385-mini-parser) |
+| [0386-lexicographical-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0386-lexicographical-numbers) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
