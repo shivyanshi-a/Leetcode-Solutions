@@ -396,6 +396,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0401-binary-watch](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0401-binary-watch) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0461-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0461-hamming-distance) |
 ## Counting
 |  |
 | ------- |
