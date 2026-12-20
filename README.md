@@ -368,6 +368,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
+| [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -412,6 +413,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0476-number-complement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0476-number-complement) |
+| [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
 ## Counting
 |  |
 | ------- |
@@ -637,6 +639,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 | [0470-implement-rand10-using-rand7](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0470-implement-rand10-using-rand7) |
+| [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
 ## Simulation
 |  |
 | ------- |
