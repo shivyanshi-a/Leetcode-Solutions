@@ -375,6 +375,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0240-search-a-2d-matrix-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0324-wiggle-sort-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Sliding Window
 |  |
@@ -488,6 +489,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0367-valid-perfect-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0368-largest-divisible-subset](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0371-sum-of-two-integers) |
+| [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
 ## Simulation
 |  |
 | ------- |
@@ -992,4 +994,12 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
