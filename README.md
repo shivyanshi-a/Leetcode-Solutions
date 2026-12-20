@@ -640,6 +640,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 | [0470-implement-rand10-using-rand7](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0470-implement-rand10-using-rand7) |
 | [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
+| [0478-generate-random-point-in-a-circle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 ## Simulation
 |  |
 | ------- |
@@ -1137,6 +1138,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0223-rectangle-area](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0223-rectangle-area) |
 | [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
 | [0391-perfect-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
+| [0478-generate-random-point-in-a-circle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 ## Queue
 |  |
 | ------- |
@@ -1236,6 +1238,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0384-shuffle-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0398-random-pick-index) |
 | [0470-implement-rand10-using-rand7](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0470-implement-rand10-using-rand7) |
+| [0478-generate-random-point-in-a-circle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 ## Reservoir Sampling
 |  |
 | ------- |
@@ -1267,6 +1270,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0470-implement-rand10-using-rand7) |
+| [0478-generate-random-point-in-a-circle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 ## Probability and Statistics
 |  |
 | ------- |
