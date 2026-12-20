@@ -191,6 +191,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
+| [0460-lfu-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0460-lfu-cache) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
@@ -698,6 +699,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0432-all-oone-data-structure](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0432-all-oone-data-structure) |
 | [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
+| [0460-lfu-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0460-lfu-cache) |
 ## Recursion
 |  |
 | ------- |
@@ -1032,12 +1034,14 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0384-shuffle-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0384-shuffle-an-array) |
 | [0432-all-oone-data-structure](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0432-all-oone-data-structure) |
+| [0460-lfu-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0460-lfu-cache) |
 ## Doubly-Linked List
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0432-all-oone-data-structure](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0432-all-oone-data-structure) |
+| [0460-lfu-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0460-lfu-cache) |
 ## Iterator
 |  |
 | ------- |
