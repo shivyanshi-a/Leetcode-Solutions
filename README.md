@@ -214,6 +214,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0406-queue-reconstruction-by-height](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0406-queue-reconstruction-by-height) |
 | [0414-third-maximum-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
+| [0436-find-right-interval](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0436-find-right-interval) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -330,6 +331,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0427-construct-quad-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
+| [0436-find-right-interval](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0436-find-right-interval) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -705,6 +707,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0374-guess-number-higher-or-lower](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0436-find-right-interval](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0436-find-right-interval) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
