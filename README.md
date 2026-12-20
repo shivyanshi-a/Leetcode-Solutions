@@ -657,6 +657,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0479-largest-palindrome-product](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0479-largest-palindrome-product) |
 | [0483-smallest-good-base](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0483-smallest-good-base) |
 | [0486-predict-the-winner](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
+| [0492-construct-the-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0492-construct-the-rectangle) |
 ## Simulation
 |  |
 | ------- |
