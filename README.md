@@ -871,6 +871,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0337-house-robber-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0427-construct-quad-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0427-construct-quad-tree) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0429-n-ary-tree-level-order-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -947,6 +948,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0365-water-and-jug-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
 | [0407-trapping-rain-water-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0407-trapping-rain-water-ii) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0429-n-ary-tree-level-order-traversal) |
 ## Graph Theory
 |  |
 | ------- |
