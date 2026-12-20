@@ -649,6 +649,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
 | [0478-generate-random-point-in-a-circle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
 | [0479-largest-palindrome-product](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0479-largest-palindrome-product) |
+| [0483-smallest-good-base](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0483-smallest-good-base) |
 ## Simulation
 |  |
 | ------- |
@@ -784,6 +785,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0441-arranging-coins](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
+| [0483-smallest-good-base](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0483-smallest-good-base) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
