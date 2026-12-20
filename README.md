@@ -87,6 +87,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [0481-magical-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0481-magical-string) |
+| [0482-license-key-formatting](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
