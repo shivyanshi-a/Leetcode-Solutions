@@ -85,6 +85,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0467-unique-substrings-in-wraparound-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0468-validate-ip-address](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
+| [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [0520-detect-capital](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
@@ -363,6 +364,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -561,6 +563,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0467-unique-substrings-in-wraparound-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
+| [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
 |  |
@@ -1163,6 +1166,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0416-partition-equal-subset-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -1233,6 +1237,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 ## Bidirectional Search
 |  |
 | ------- |
