@@ -386,6 +386,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Trie
 |  |
 | ------- |
@@ -703,6 +704,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0445-add-two-numbers-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -935,6 +937,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Combinatorics
 |  |
 | ------- |
