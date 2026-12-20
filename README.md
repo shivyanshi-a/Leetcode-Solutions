@@ -315,6 +315,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0260-single-number-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
+| [0371-sum-of-two-integers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 ## Counting
 |  |
@@ -486,6 +487,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0365-water-and-jug-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0367-valid-perfect-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0368-largest-divisible-subset](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0368-largest-divisible-subset) |
+| [0371-sum-of-two-integers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0371-sum-of-two-integers) |
 ## Simulation
 |  |
 | ------- |
