@@ -63,6 +63,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0345-reverse-vowels-of-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0383-ransom-note) |
 | [0385-mini-parser](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0385-mini-parser) |
+| [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -545,6 +546,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0321-create-maximum-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0321-create-maximum-number) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0385-mini-parser](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0385-mini-parser) |
+| [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -686,6 +688,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0365-water-and-jug-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0385-mini-parser](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0385-mini-parser) |
 | [0386-lexicographical-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0386-lexicographical-numbers) |
+| [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
