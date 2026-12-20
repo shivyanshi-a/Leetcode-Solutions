@@ -378,6 +378,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0485-max-consecutive-ones](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -498,6 +499,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0427-construct-quad-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0427-construct-quad-tree) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Sliding Window
 |  |
@@ -795,6 +797,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
 | [0483-smallest-good-base](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0483-smallest-good-base) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
@@ -806,6 +809,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0148-sort-list) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -1134,11 +1138,13 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0406-queue-reconstruction-by-height](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0406-queue-reconstruction-by-height) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 ## Segment Tree
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0406-queue-reconstruction-by-height](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0406-queue-reconstruction-by-height) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 ## Sweep Line
 |  |
 | ------- |
@@ -1152,6 +1158,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0352-data-stream-as-disjoint-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 ## Geometry
 |  |
 | ------- |
@@ -1305,6 +1312,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
+| [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
 ## Zero-Sum Game
 |  |
 | ------- |
