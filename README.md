@@ -362,6 +362,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -404,6 +405,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0461-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0461-hamming-distance) |
 | [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
+| [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 ## Counting
 |  |
 | ------- |
@@ -558,6 +560,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0466-count-the-repetitions](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0466-count-the-repetitions) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0467-unique-substrings-in-wraparound-string) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
+| [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
 |  |
@@ -849,6 +852,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0357-count-numbers-with-unique-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0401-binary-watch](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0401-binary-watch) |
+| [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 ## Quickselect
 |  |
 | ------- |
@@ -1245,6 +1249,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
+| [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 ## Rejection Sampling
 |  |
 | ------- |
