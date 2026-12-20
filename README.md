@@ -66,6 +66,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -556,6 +557,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0385-mini-parser](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0385-mini-parser) |
 | [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
+| [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -619,6 +621,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0390-elimination-game](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0390-elimination-game) |
+| [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
 ## Binary Search
 |  |
 | ------- |
