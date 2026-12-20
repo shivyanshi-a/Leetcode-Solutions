@@ -133,6 +133,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0455-assign-cookies](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
 | [0466-count-the-repetitions](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0466-count-the-repetitions) |
+| [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
 | [0541-reverse-string-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
@@ -236,6 +237,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0455-assign-cookies](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
+| [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Array
 |  |
@@ -365,6 +367,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
+| [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -767,6 +770,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0436-find-right-interval](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0456-132-pattern) |
+| [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
