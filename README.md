@@ -441,6 +441,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0354-russian-doll-envelopes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0354-russian-doll-envelopes) |
 | [0357-count-numbers-with-unique-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0368-largest-divisible-subset](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0368-largest-divisible-subset) |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -492,6 +493,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0368-largest-divisible-subset](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0371-sum-of-two-integers) |
 | [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -1006,4 +1008,12 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0372-super-pow](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0372-super-pow) |
+## Minimax
+|  |
+| ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
+## Game Theory
+|  |
+| ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
 <!---LeetCode Topics End-->
