@@ -317,6 +317,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0413-arithmetic-slices](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0413-arithmetic-slices) |
 | [0414-third-maximum-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0419-battleships-in-a-board](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0419-battleships-in-a-board) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -739,6 +740,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0386-lexicographical-numbers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0386-lexicographical-numbers) |
 | [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
 | [0404-sum-of-left-leaves](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0404-sum-of-left-leaves) |
+| [0419-battleships-in-a-board](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0419-battleships-in-a-board) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
@@ -795,6 +797,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0407-trapping-rain-water-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0407-trapping-rain-water-ii) |
+| [0419-battleships-in-a-board](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0419-battleships-in-a-board) |
 ## Monotonic Stack
 |  |
 | ------- |
