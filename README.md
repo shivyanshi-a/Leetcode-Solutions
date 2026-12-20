@@ -306,6 +306,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0384-shuffle-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
 | [0393-utf-8-validation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0393-utf-8-validation) |
+| [0403-frog-jump](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0403-frog-jump) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -477,6 +478,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0377-combination-sum-iv](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
+| [0403-frog-jump](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0403-frog-jump) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
