@@ -81,6 +81,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0443-string-compression](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0459-repeated-substring-pattern) |
+| [0466-count-the-repetitions](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0466-count-the-repetitions) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0520-detect-capital](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
@@ -128,6 +129,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0443-string-compression](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
+| [0466-count-the-repetitions](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0466-count-the-repetitions) |
 | [0541-reverse-string-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
@@ -551,6 +553,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0458-poor-pigs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0458-poor-pigs) |
 | [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
+| [0466-count-the-repetitions](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0466-count-the-repetitions) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
