@@ -68,6 +68,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0392-is-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -384,6 +385,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0334-increasing-triplet-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0376-wiggle-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0376-wiggle-subsequence) |
 | [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
+| [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1328-break-a-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1328-break-a-palindrome) |
@@ -568,6 +570,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0385-mini-parser](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0385-mini-parser) |
 | [0388-longest-absolute-file-path](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -774,6 +777,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0084-largest-rectangle-in-histogram](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0321-create-maximum-number](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0321-create-maximum-number) |
+| [0402-remove-k-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0402-remove-k-digits) |
 ## Combinatorics
 |  |
 | ------- |
