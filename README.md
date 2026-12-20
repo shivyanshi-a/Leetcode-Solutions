@@ -313,6 +313,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0406-queue-reconstruction-by-height](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0406-queue-reconstruction-by-height) |
 | [0407-trapping-rain-water-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0410-split-array-largest-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0413-arithmetic-slices](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0413-arithmetic-slices) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -429,6 +430,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0220-contains-duplicate-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0239-sliding-window-maximum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0413-arithmetic-slices](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0413-arithmetic-slices) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
@@ -489,6 +491,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
 | [0403-frog-jump](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0403-frog-jump) |
 | [0410-split-array-largest-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0413-arithmetic-slices](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0413-arithmetic-slices) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
