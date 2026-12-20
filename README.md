@@ -341,6 +341,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0393-utf-8-validation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0393-utf-8-validation) |
 | [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
+| [0401-binary-watch](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0401-binary-watch) |
 ## Counting
 |  |
 | ------- |
@@ -738,6 +739,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0357-count-numbers-with-unique-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
+| [0401-binary-watch](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0401-binary-watch) |
 ## Quickselect
 |  |
 | ------- |
