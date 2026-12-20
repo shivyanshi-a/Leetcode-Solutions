@@ -641,6 +641,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0470-implement-rand10-using-rand7](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0470-implement-rand10-using-rand7) |
 | [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
 | [0478-generate-random-point-in-a-circle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0478-generate-random-point-in-a-circle) |
+| [0479-largest-palindrome-product](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0479-largest-palindrome-product) |
 ## Simulation
 |  |
 | ------- |
@@ -1275,4 +1276,8 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0470-implement-rand10-using-rand7) |
+## Enumeration
+|  |
+| ------- |
+| [0479-largest-palindrome-product](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0479-largest-palindrome-product) |
 <!---LeetCode Topics End-->
