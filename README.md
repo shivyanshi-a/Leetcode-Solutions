@@ -581,6 +581,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0423-reconstruct-original-digits-from-english) |
+| [0441-arranging-coins](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0441-arranging-coins) |
 ## Simulation
 |  |
 | ------- |
@@ -709,6 +710,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0436-find-right-interval](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0436-find-right-interval) |
+| [0441-arranging-coins](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 ## Interactive
 |  |
