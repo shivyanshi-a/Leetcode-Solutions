@@ -300,6 +300,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0384-shuffle-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0384-shuffle-an-array) |
 | [0391-perfect-rectangle](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0391-perfect-rectangle) |
+| [0393-utf-8-validation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0393-utf-8-validation) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
@@ -334,6 +335,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
+| [0393-utf-8-validation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0393-utf-8-validation) |
 ## Counting
 |  |
 | ------- |
