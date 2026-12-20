@@ -339,6 +339,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0371-sum-of-two-integers](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0389-find-the-difference) |
 | [0393-utf-8-validation](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0393-utf-8-validation) |
+| [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -380,6 +381,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0324-wiggle-sort-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0324-wiggle-sort-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0376-wiggle-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0376-wiggle-subsequence) |
+| [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
 | [0409-longest-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1328-break-a-palindrome](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1328-break-a-palindrome) |
@@ -470,6 +472,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0376-wiggle-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0376-wiggle-subsequence) |
 | [0377-combination-sum-iv](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0377-combination-sum-iv) |
 | [0392-is-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0392-is-subsequence) |
+| [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -779,6 +782,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0140-word-break-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0140-word-break-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
 ## Tree
 |  |
 | ------- |
