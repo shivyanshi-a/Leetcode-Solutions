@@ -399,6 +399,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0405-convert-a-number-to-hexadecimal](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0461-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0461-hamming-distance) |
+| [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 ## Counting
 |  |
 | ------- |
@@ -549,6 +550,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0435-non-overlapping-intervals](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0458-poor-pigs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0458-poor-pigs) |
+| [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -617,6 +619,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0458-poor-pigs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0458-poor-pigs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 ## Simulation
 |  |
 | ------- |
@@ -892,6 +895,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0241-different-ways-to-add-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0397-integer-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0397-integer-replacement) |
+| [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 ## Tree
 |  |
 | ------- |
@@ -1199,6 +1203,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 ## Randomized
 |  |
 | ------- |
@@ -1228,4 +1233,8 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
+## Bitmask
+|  |
+| ------- |
+| [0464-can-i-win](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0464-can-i-win) |
 <!---LeetCode Topics End-->
