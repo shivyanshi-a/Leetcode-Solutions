@@ -198,6 +198,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0454-4sum-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0454-4sum-ii) |
 | [0457-circular-array-loop](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0457-circular-array-loop) |
 | [0460-lfu-cache](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0460-lfu-cache) |
+| [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
@@ -369,6 +370,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0475-heaters) |
 | [0477-total-hamming-distance](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
+| [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -438,6 +440,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0407-trapping-rain-water-ii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -501,6 +504,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0413-arithmetic-slices](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0413-arithmetic-slices) |
 | [0424-longest-repeating-character-replacement](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
 | [0567-permutation-in-string](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 ## Dynamic Programming
 |  |
@@ -1280,4 +1284,8 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 |  |
 | ------- |
 | [0479-largest-palindrome-product](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0479-largest-palindrome-product) |
+## Treap
+|  |
+| ------- |
+| [0480-sliding-window-median](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0480-sliding-window-median) |
 <!---LeetCode Topics End-->
