@@ -432,6 +432,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0337-house-robber-iii](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0337-house-robber-iii) |
 | [0343-integer-break](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0343-integer-break) |
 | [0354-russian-doll-envelopes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0354-russian-doll-envelopes) |
+| [0357-count-numbers-with-unique-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0472-concatenated-words](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0472-concatenated-words) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
@@ -477,6 +478,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0335-self-crossing](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0335-self-crossing) |
 | [0342-power-of-four](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0343-integer-break) |
+| [0357-count-numbers-with-unique-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 ## Simulation
 |  |
 | ------- |
@@ -666,6 +668,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0257-binary-tree-paths](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0282-expression-add-operators) |
 | [0301-remove-invalid-parentheses](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0357-count-numbers-with-unique-digits](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 ## Quickselect
 |  |
 | ------- |
