@@ -379,6 +379,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0486-predict-the-winner](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 | [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
 | [0493-reverse-pairs](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0704-binary-search](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0912-sort-an-array) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
@@ -585,6 +586,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [1770-maximum-score-from-performing-multiplication-operations](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/1770-maximum-score-from-performing-multiplication-operations) |
 ## String Matching
 |  |
@@ -889,6 +891,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0401-binary-watch](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0401-binary-watch) |
 | [0473-matchsticks-to-square](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0491-non-decreasing-subsequences) |
+| [0494-target-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0494-target-sum) |
 ## Quickselect
 |  |
 | ------- |
@@ -1204,6 +1207,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | [0279-perfect-squares](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0279-perfect-squares) |
 | [0416-partition-equal-subset-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -1278,6 +1282,7 @@ Daily Leetcode problem solutions automatically synced via LeetHub
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/shivyanshi-a/Leetcode-Solutions/tree/master/0494-target-sum) |
 ## Bidirectional Search
 |  |
 | ------- |
